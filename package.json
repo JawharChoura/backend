@@ -1,0 +1,13 @@
+{
+  "name": "new-app-json-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Backend JSON Server for Angular new-app project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "json-server": "^0.17.4"
+  }
+}
